@@ -90,13 +90,14 @@ This project introduces a **Quality-First and Diversity-Aware Re-Ranking Framewo
 - `requirements.txt` — Python package dependencies
 - *(Full modular Python source code & benchmark scripts coming via VS Code push)*
 
-## 8. Conclusion
-
-This work demonstrates that tackling clickbait and repetitive scrolling directly at the ranking layer substantially improves feed quality and topical balance. Replacing engagement-only sorting with a composite quality-first, diversity-aware greedy Top-K objective lifts mean quality by **+238%** (synthetic) and **+86.2%** (Kaggle), raises informative share from **0.0% to 99.3%** (synthetic) and **3.3% to 73.3%** (Kaggle), and cuts engagement reliance by **85.3%** and **50.5%**, respectively. Blinded human evaluation (N = 60) independently confirms these gains, rating the re-ranked feed **+1.0444 points higher** on a 1–5 scale with statistically significant separation (p = 5.39 &times; 10<sup>&minus;8</sup>).
-
-## 9. Future Work
+## 8. Future Work
 
 - **Semantic Embeddings:** Replace metadata-only proxies and TF-IDF with transformer embeddings (e.g., **SBERT**) to catch paraphrased duplicates and evaluate raw post text directly.
 - **Multimodal Content Scoring:** Extend quality and informativeness estimation to images, short-form videos, and audio cues.
 - **Adaptive Personalization:** Add user-controllable sliders balancing relevance (U<sub>i</sub>), quality (Q<sub>i</sub>), and diversity (D<sub>i</sub>) alongside session-fatigue cues.
 - **Live User Trials:** Validate real-world reductions in passive scrolling time and user satisfaction through multi-session controlled trials and A/B experiments.
+
+
+## 9. Conclusion
+
+This work demonstrates that tackling clickbait and repetitive scrolling directly at the ranking layer substantially improves feed quality and topical balance. Replacing engagement-only sorting with a composite quality-first, diversity-aware greedy Top-K objective lifts mean quality by **+238%** (synthetic) and **+86.2%** (Kaggle), raises informative share from **0.0% to 99.3%** (synthetic) and **3.3% to 73.3%** (Kaggle), and cuts engagement reliance by **85.3%** and **50.5%**, respectively. Blinded human evaluation (N = 60) independently confirms these gains, rating the re-ranked feed **+1.0444 points higher** on a 1–5 scale with statistically significant separation (p = 5.39 &times; 10<sup>&minus;8</sup>).
